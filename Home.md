@@ -11,3 +11,39 @@ Welcome to the Data-Engineering wiki!
 * Making data available to users securely 
 ### Goal:
 The goal of Data Engineering is to make quality data available for analytics and decision-making. And it does this by collecting raw source data, processing data so it becomes usable, storing data, and making quality data available to users securely.  
+### The role of a Data Engineer includes:
+* Gathering data from disparate sources.
+* Integrating data into a unified view for data consumers.
+* Preparing data for analytics and reporting.
+* Managing data pipelines for a continuous flow of data from source to destination systems.
+* Managing the complete infrastructure for the collection, processing, and storage of data.
+## Types of Data
+* Structured
+* Semi-structured
+* Unstructured
+### Structured:
+ Structured data is data that is well organized in formats that can be stored in databases and lend itself to standard data analysis methods and tools; Structured data is objective facts and numbers that can be collected, exported, stored, and organized in typical databases.
+* SQL Databases 
+* Online Transaction Processing (or OLTP) 
+* Spreadsheets 
+* Online Forms
+* Global Positioning Systems (or GPS) 
+* Radio Frequency Identification (or RFID) tags;
+* Network and Web server logs
+### Semi-structured
+Semi-structured data is data that is somewhat organized and relies on meta tags for grouping and hierarchy; 
+* E-mails
+* XML and other markup languages
+* Binary executables 
+* TCP/IP packets
+* Zipped files 
+### Unstructured 
+Unstructured data is data that is not conventionally organized in the form of rows and columns in a particular format.
+* Web pages
+* Social media feeds
+* Images in varied file formats (such as JPEG, GIF, and PNG) 
+* Video 
+* Audio files 
+* Documents and PDF files 
+* PowerPoint presentations
+* Media logs
