@@ -52,6 +52,6 @@ Unstructured data is data that is not conventionally organized in the form of ro
 * Programming languages such as Python, R, and Java, for developing applications and controlling application behaviour.
 * Shell and Scripting languages, such as Unix/Linux Shell, and PowerShell, for automating repetitive operational tasks.
 ### Data Repository 
-*  databases
-*  data warehouses
-*  big data
+*  Databases
+*  Data Warehouses
+*  Big Data
