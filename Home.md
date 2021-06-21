@@ -59,3 +59,8 @@ Unstructured data is data that is not conventionally organized in the form of ro
 * RDBMS does not work well with semi-structured and unstructured data 
 * For migration between two RDBMSs, schemas and type of data need to be identical between the source and destination tables.
 * Relational databases have a limit on the length of data fields, which means if you try to enter more information into a field than it can accommodate, the information will not be stored
+### common types of NoSQL databases
+* Key-value store
+* Document-based
+* Column-based
+* graph-based
