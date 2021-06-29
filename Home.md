@@ -112,3 +112,7 @@ A Data Lake is a data repository that can store large amounts of structured, sem
 * Variety (Drivers)
 * Veracity (Quality of data)
 * Value (Profit)
+## Big Data Tools
+* Hadoop provides distributed storage and processing of large datasets across clusters of computers. One of its main components, the Hadoop File Distribution System, or HDFS, is a storage system for big data.
+* Hive is a data warehouse software for reading, writing, and managing large datasets.
+* Spark is a general-purpose data processing engine designed to extract and process large volumes of data. 
