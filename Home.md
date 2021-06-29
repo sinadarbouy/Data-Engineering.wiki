@@ -69,7 +69,7 @@ Unstructured data is data that is not conventionally organized in the form of ro
 * **the database servers**, which could be relational, non-relational, or both, that extract data from different sources.
 *  **the OLAP Server**, a category of software that allows users to process and analyze information coming from multiple database servers
 *  **the client front-end** layer. This tier includes all the tools and applications used for querying, reporting, and analyzing data
-## data mart
+## Data mart
  a sub-section of the data warehouse, built specifically for a particular business function, purpose, or community of users
 * provide users' data that is most relevant to them when they need it
 * accelerate business processes by providing efficient response times
