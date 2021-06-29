@@ -79,3 +79,30 @@ Unstructured data is data that is not conventionally organized in the form of ro
 ## Data lakes
 A Data Lake is a data repository that can store large amounts of structured, semi-structured, and unstructured data in their native format. While a data warehouse stores data that has been cleaned, processed and transformed for a specific need, you do not need to define the structure and schema of data before loading it into the data lake. 
 
+***
+## ETL(Extract, Transform,Load)
+## ELT(Extract, Load,Transform)
+## Data Pipeline
+### Advantages of ELT
+* shortens the cycle between extraction and delivery.
+* allows you to ingest volumes of raw data as immediately as the data becomes available.
+* ELT affords greater flexibility to analysts and data scientists for exploratory data analytics
+* ELT transforms only that data that is required for a particular analysis so it can be leveraged for multiple use cases.
+* The entire structure of the data in the warehouse may need to be modified if it is not suited for a new use case
+* ELT is more suited to work with Big Data
+### Data Pipeline
+* encompasses the entire journey of moving data from one system to another, of which ETL and ELT may be subsets
+* Data pipelines can be architected for batch processing, for streaming data, and a combination of batch and streaming data.
+* This is particularly useful for data that needs constant updating, such as data from a sensor monitoring traffic
+* supports both long-running batch queries and smaller interactive queries.
+* The destination for a data pipeline is typically a data lake,
+## Data Integration Usage
+* Data consistency across application
+* Master data management
+* Data sharing between enterprises
+* Data migration and consolidation
+## Data Integration Include
+* includes accessing, queueing, or extracting data from operational systems transforming 
+* merging extracted data either logically or physically 
+* data quality and governance
+* delivering data through an integrated approach for analytics purposes
