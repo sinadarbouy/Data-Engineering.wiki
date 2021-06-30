@@ -116,3 +116,16 @@ A Data Lake is a data repository that can store large amounts of structured, sem
 * Hadoop provides distributed storage and processing of large datasets across clusters of computers. One of its main components, the Hadoop File Distribution System, or HDFS, is a storage system for big data.
 * Hive is a data warehouse software for reading, writing, and managing large datasets.
 * Spark is a general-purpose data processing engine designed to extract and process large volumes of data. 
+### Security
+## The CIA Triad
+* Confidentiality (Controlling unauthorized access)
+* Integrity (resource are trustworthy)
+* Availability
+# security, be it infrastructure, network, application, or data security.
+## The architecture of a data
+* Data Ingestion or Data Collection Layer, responsible for bringing data from source systems into the data platform.
+* Data Storage and Integration Layer, responsible for storing and merging extracted data.
+* Data Processing Layer, responsible for validating, transforming, and applying business rules to data.
+* Analysis and User Interface Layer, responsible for delivering processed data to data consumers.
+* Data Pipeline Layer, responsible for implementing and maintaining a continuously flowing data pipeline.
+
