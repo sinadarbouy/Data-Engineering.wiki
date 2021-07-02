@@ -129,3 +129,13 @@ A Data Lake is a data repository that can store large amounts of structured, sem
 * Analysis and User Interface Layer, responsible for delivering processed data to data consumers.
 * Data Pipeline Layer, responsible for implementing and maintaining a continuously flowing data pipeline.
 
+***
+Data Governance is a collection of principles, practices, and processes that help maintain the security, privacy, and integrity of data through its lifecycle.
+Compliance covers the processes and procedures through which an organization adheres to regulations and conducts its operations in a legal and ethical manner.
+## Tools:
+* Authentication and Access Control.
+* Encryption and Data Masking.
+* Hosting options that comply with requirements and restrictions for international data transfers.
+* Monitoring and Alerting functionalities.
+* Data erasure tools that ensure deleted data cannot be retrieved.
+
