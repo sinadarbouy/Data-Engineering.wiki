@@ -128,7 +128,14 @@ A Data Lake is a data repository that can store large amounts of structured, sem
 * Data Processing Layer, responsible for validating, transforming, and applying business rules to data.
 * Analysis and User Interface Layer, responsible for delivering processed data to data consumers.
 * Data Pipeline Layer, responsible for implementing and maintaining a continuously flowing data pipeline.
-
+## Data Wrangling
+* Structurally manipulate and combine data using Joins and Unions.
+* Normalize data, that is, clean the database of unused and redundant data.
+* Denormalize data, that is, combine data from multiple tables into a single table so that it can be queried faster.
+## Cleansing activities include
+* Profiling data to uncover anomalies and quality issues.
+* Visualizing data using statistical methods in order to spot outliers.
+* Fixing issues such as missing values, duplicate data, irrelevant data, inconsistent formats, syntax errors, and outliers.
 ***
 Data Governance is a collection of principles, practices, and processes that help maintain the security, privacy, and integrity of data through its lifecycle.
 Compliance covers the processes and procedures through which an organization adheres to regulations and conducts its operations in a legal and ethical manner.
