@@ -25,3 +25,6 @@ they prepared by building a timeline and collecting data with employee surveys t
 ## act
 * implement changes and take actions 
  
+***
+## Data ecosystems
+elements that interact with one another in order to produce, manage, store, organize, analyze, and share data
