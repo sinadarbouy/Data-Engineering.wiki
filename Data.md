@@ -6,9 +6,12 @@ The six steps of the data analysis process:
 * analyze
 * share
 * act
-
- 
+## ask
+The analysts asked questions to define both the issue to be solved and what would equal a successful result. 
+## prepare
+they prepared by building a timeline and collecting data with employee surveys that were designed to be inclusive.
 ## Process:
+* cleaning it to make sure it was complete, correct, relevant, and free of errors and outliers. 
 *  collected, stored, managed, and protected
 * The raw data was uploaded to an internal data warehouse for an additional layer of security.
 ## analyze
