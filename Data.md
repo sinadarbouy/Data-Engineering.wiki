@@ -38,11 +38,6 @@ The six steps of the data analysis process:
 ***
 ## Data ecosystems
 elements that interact with one another in order to produce, manage, store, organize, analyze, and share data
-* implement changes and take actions 
- 
-***
-## Data ecosystems
-elements that interact with one another in order to produce, manage, store, organize, analyze, and share data
 ## Data science
 creating new ways of modelling and understanding the unknown by using raw data
 ## Data analysis
