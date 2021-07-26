@@ -36,14 +36,23 @@ The six steps of the data analysis process:
 * implement changes and take actions 
 *  Putting your insights to work to solve the problem
 ***
+## Data:
+ A collection of facts
 ## Data ecosystems
-elements that interact with one another in order to produce, manage, store, organize, analyze, and share data
+The various elements that interact with one another in order to produce, manage, store, organize, analyze, and share data
 ## Data science
 creating new ways of modelling and understanding the unknown by using raw data
+A field of study that uses raw data to create new ways of modelling and understanding the unknown
+## Data analyst:
+Someone who collects, transforms, and organizes data in order to drive informed decision-making
 ## Data analysis
 The collection, transformation, and organization of data in order to draw conclusions, make predictions, and drive informed decision-making
 ## Data analytics
 the science of data
+## Dataset:
+ A collection of data that can be manipulated or analyzed as one unit
+## Data-driven decision-making
+Using facts to guide business strategy
 
 
 
