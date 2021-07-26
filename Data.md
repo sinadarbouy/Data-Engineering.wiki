@@ -7,24 +7,85 @@ The six steps of the data analysis process:
 * share
 * act
 ## ask
-The analysts asked questions to define both the issue to be solved and what would equal a successful result. 
+* Ask questions and define the problem.
+* The analysts asked questions to define both the issue to be solved and what would equal a successful result. 
+* Business Challenge/Objective/Question 
 ## prepare
-they prepared by building a timeline and collecting data with employee surveys that were designed to be inclusive.
+* Prepare data by collecting and storing the information.
+* they prepared by building a timeline and collecting data with employee surveys that were designed to be inclusive.
+*  Data generation, collection, storage, and data management
 ## Process:
+* Process data by cleaning and checking the information
 * cleaning it to make sure it was complete, correct, relevant, and free of errors and outliers. 
 *  collected, stored, managed, and protected
 * The raw data was uploaded to an internal data warehouse for an additional layer of security.
+* Data cleaning/data integrity
 ## analyze
+* Analyze data to find patterns, relationships, and trends.
 *  analyze 
 * discover  
 * document exactly what they found in the analysis,
-
+* Data exploration, visualization, and analysis
 ## share
+* Share data with your audience.
 * sharing the report
 * communicate the results
+* Communicating and interpreting results 
 ## act
+* Act on the data and use the analysis results.
+* implement changes and take actions 
+*  Putting your insights to work to solve the problem
+***
+## Data ecosystems
+elements that interact with one another in order to produce, manage, store, organize, analyze, and share data
 * implement changes and take actions 
  
 ***
 ## Data ecosystems
 elements that interact with one another in order to produce, manage, store, organize, analyze, and share data
+## Data science
+creating new ways of modelling and understanding the unknown by using raw data
+## Data analysis
+The collection, transformation, and organization of data in order to draw conclusions, make predictions, and drive informed decision-making
+## Data analytics
+the science of data
+
+
+
+# At the heart of data-driven decision making is data.
+
+
+
+## EMC's data analysis life cycle
+1. Discovery
+1. Pre-processing data
+1. Model planning
+1. Model building
+1. Communicate results
+1. Operationalize
+## SAS's iterative life cycle
+1. Ask
+1. Prepare
+1. Explore
+1. Model
+1. Implement
+1. Act
+1. Evaluate
+## Project-based data analytics life cycle 
+1. Identifying the problem
+1. Designing data requirements
+1. Pre-processing data
+1. Performing data analysis
+1. Visualizing data+
+## Big data analytics life cycle
+1. Business case evaluation
+1. Data identification
+1. Data acquisition and filtering
+1. Data extraction
+1. Data validation and cleaning 
+1. Data aggregation and representation
+1. Data analysis
+1. Data visualization
+1. Utilization of analysis results
+
+
