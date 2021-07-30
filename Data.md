@@ -98,3 +98,23 @@ Using facts to guide business strategy
 * Data design: thinking about how to organize data and information
 * Data strategy: thinking about the people, processes, and tools used in data analysis 
 
+Analytical skills: Qualities and characteristics associated with using facts to solve problems
+Analytical thinking: The process of identifying and defining a problem, then solving it by using
+data in an organized, step-by-step manner
+Context: The condition in which something exists or happens
+Gap analysis: A method for examining and evaluating the current state of a process in order
+to identify opportunities for improvement in the future
+
+***
+### Variations of the data life cycle
+**Plan**: Decide what kind of data is needed, how it will be managed, and who will be responsible for it.
+
+**Capture**: Collect or bring in data from a variety of different sources.
+
+**Manage**: Care for and maintain the data. This includes determining how and where it is stored and the tools used to do so.
+
+**Analyze**: Use the data to solve problems, make decisions, and support business goals.
+
+**Archive**: Keep relevant data stored for long-term and future reference.
+
+**Destroy**: Remove data from storage and delete any shared copies of the data.
