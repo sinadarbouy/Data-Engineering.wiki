@@ -40,6 +40,21 @@
 * Making predictions 
 * Categorizing things 
 * Spotting something unusual 
+* *  surprising and rare data point.
 * Identifying themes 
 * Discovering connections 
 * Finding patterns
+* *  repeating trends
+# Highly effective questions are SMART questions:
+* Specific: Does the question focus on a particular car feature?
+* Measurable: Does the question include a feature rating system?
+* Action-oriented: Does the question influence creation of different or new feature packages?
+* Relevant: Does the question identify which features make or break a potential car purchase?
+* Time-bound: Does the question validate data on the most popular features from the last three years? 
+# Things to avoid when asking questions
+* Leading questions: questions that only have a particular response
+* * Example: This product is too expensive, isn’t it?
+* Closed-ended questions: questions that ask for a one-word or brief response only
+* * Example: Were you satisfied with the customer trial?
+* Vague questions: questions that aren’t specific or don’t provide context
+* * Example: Does the tool work for you?
