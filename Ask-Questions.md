@@ -36,3 +36,10 @@
 **What would help me understand this if I were the listener?**
 ## Step 6: Act
 > **How can I use the feedback I received during the share phase (step 5) to actually meet the stakeholder’s needs and expectations?
+# Six problem types
+* Making predictions 
+* Categorizing things 
+* Spotting something unusual 
+* Identifying themes 
+* Discovering connections 
+* Finding patterns
